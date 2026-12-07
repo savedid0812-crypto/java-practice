@@ -1,0 +1,19 @@
+class Solution {
+    public String solution(String my_string, int s, int e) {
+        String answer = ""; 
+       String a=my_string.substring(0,s);
+        String b="";
+        String c=my_string.substring(e+1);
+        
+       for(int i=e;i>=s;i--) {
+    	b +=my_string.charAt(i);   
+       }
+       
+       answer=a+b+c;
+        
+        
+        
+        
+        return answer;
+    }
+}
